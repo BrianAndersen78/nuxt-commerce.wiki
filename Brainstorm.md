@@ -6,9 +6,9 @@ The project shoud be able to run on edge servers. ( Netlify, Cloudflare etc. )
 
 ## The project is divided in 4 parts. 
 
-### The template engine. 
+### The template engine/system. 
 * _written in tailwind?_
-* Templates should be dynamic, with our standard template as fallback. 
+* Templates should be dynamic, with our standard template as fallback/default. 
 
 ### The data layer. 
 Holding all data objects, and binding the template engine to the backend connector.

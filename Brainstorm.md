@@ -4,5 +4,11 @@ We are building a commerce frontend for multible backend systems. To star with, 
 
 The project is divided in 4 parts. 
 
-1. The template engine. - _written in tailwind?_
-2. The data layer, holding all data objects, and binding the template engine to the backend connector. _These dataobjects should be written in ts?_  
+## The template engine. - _written in tailwind?_
+
+## The data layer, holding all data objects, and binding the template engine to the backend connector. _These dataobjects should be written in ts?_  
+
+## The WP/WooCommerce connector.
+
+## A WordPress plugin handling any layout customization options, and modifying WP for headless use.
+We should consider removing menu items for pages/posts to remove any confusion for end users.

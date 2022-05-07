@@ -4,7 +4,7 @@ We are building a commerce frontend for multible backend systems. To start with,
 
 The project shoud be able to run on edge servers. ( Netlify, Cloudflare etc. )
 
-The project is divided in 4 parts. 
+## The project is divided in 4 parts. 
 
 ### The template engine. 
 * _written in tailwind?_
@@ -18,6 +18,8 @@ Holding all data objects, and binding the template engine to the backend connect
 ### The WP/WooCommerce connector.
 * A relative simple connector, handling the connections to Woo API 
 
+### A WordPress plugin handling any layout customization options, and modifying WP for headless use.
+We should consider removing menu items for pages/posts to remove any confusion for end users.
 
 ## Monetization
 Although main project is and always will be open source, there is a number of possibilities to explore for later monetization.
@@ -26,5 +28,3 @@ Although main project is and always will be open source, there is a number of po
 * Selling a AI-controlled product recommendation service
 * 
 
-### A WordPress plugin handling any layout customization options, and modifying WP for headless use.
-We should consider removing menu items for pages/posts to remove any confusion for end users.

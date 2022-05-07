@@ -1,4 +1,4 @@
-A short before-first-meeting brainstorm for the nuxt-commerce project, by Brian Andersen.
+A short before-first-meeting brainstorm for the nuxt-commerce project.
 
 We are building a commerce frontend for multible backend systems. To star with, we will focus our effort on building the core front, and a single modular connection to WP/WooCommerce backend. 
 

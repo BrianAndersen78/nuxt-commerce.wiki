@@ -29,5 +29,4 @@ Although main project is and always will be open source, there is a number of po
 * Simple hosting of backend/frontend ( many projects uses the term cloud hosting )
 * Setup of complete system for end user
 * Selling a AI-controlled product recommendation service
-* 
 

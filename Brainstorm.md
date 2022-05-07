@@ -18,8 +18,11 @@ Holding all data objects, and binding the template engine to the backend connect
 ### The WP/WooCommerce connector.
 * A relative simple connector, handling the connections to Woo API 
 
-### A WordPress plugin handling any layout customization options, and modifying WP for headless use.
-We should consider removing menu items for pages/posts to remove any confusion for end users.
+### A WordPress plugin/theme 
+* Handling any layout customization options.
+* modifying WP for headless use.
+* We should consider removing menu items for pages/posts to remove any confusion for end users.
+* _Do we need cocart?_ 
 
 ## Monetization
 Although main project is and always will be open source, there is a number of possibilities to explore for later monetization.
